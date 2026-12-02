@@ -1,0 +1,7 @@
+*.py
+shot_*_animated.mp4
+*_norm*.mp4
+*_raw.mp3
+*_tight.mp3
+clips_list*.txt
+tmp*
